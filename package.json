@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -44,6 +44,8 @@
     "react-simple-maps": "^3.0.0",
     "react-slick": "^0.30.2",
     "recharts": "^2.12.7",
+    "rehype-highlight": "^7.0.0",
+    "remark-gfm": "^4.0.0",
     "slick-carousel": "^1.8.1",
     "sort-by": "^1.2.0",
     "styled-components": "^6.1.13",
